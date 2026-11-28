@@ -1,3 +1,7 @@
+"""Defines the winning word 'Quickquestion'—the universal corporate trap
+preceding an unsolicited one-hour monologue that derails your afternoon.
+"""
+
 import os
 
 def main():

@@ -1,7 +1,12 @@
 out/
 out2/
+output/
+output1/
+output2/
+entry.txt
 __pycache__/
 *.pyc
 prompt-turn1.txt
+prompt-turn2.txt
 system-prompt.txt
 transcripts.tar.gz
